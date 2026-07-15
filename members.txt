@@ -1,0 +1,3 @@
+admin|Alice Admin|Librarian
+jsmith|John Smith|Student
+rohi|rohi|Student

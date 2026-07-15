@@ -1,0 +1,5 @@
+978-0132350884|Clean Code|Robert C. Martin|Software Engineering|Y
+978-0201633610|Design Patterns|Erich Gamma|Software Engineering|Y
+978-0439708180|Harry Potter and the Sorcerer's Stone|J.K. Rowling|Fantasy|Y
+978-0261103573|The Hobbit|J.R.R. Tolkien|Fantasy|N
+978-0141439518|Pride and Prejudice|Jane Austen|Romance|Y
